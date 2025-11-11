@@ -26,7 +26,7 @@ export default function Header({ activeSection, setActiveSection }: HeaderProps)
   return (
     <>
       {/* Mobile Menu Button */}
-      <button className="fixed top-6 left-6 z-50 lg:hidden" onClick={() => setIsOpen(!isOpen)}>
+      <button className="fixed top-6 left-6 z-50 lg:hidden cursor-pointer" onClick={() => setIsOpen(!isOpen)}>
         {isOpen ? <X className="w-6 h-6 text-accent" /> : <Menu className="w-6 h-6 text-accent" />}
       </button>
 
@@ -48,7 +48,7 @@ export default function Header({ activeSection, setActiveSection }: HeaderProps)
               <button
                 key={link.href}
                 onClick={() => handleClick(link.href)}
-                className={`block text-sm font-medium transition-colors relative pb-2 ${
+                className={`block text-sm font-medium transition-colors relative pb-2 cursor-pointer ${
                   activeSection === link.href ? "text-accent" : "text-sidebar-foreground/60 hover:text-accent"
                 }`}
               >

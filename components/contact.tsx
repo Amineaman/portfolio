@@ -2,26 +2,32 @@ const ContactSection = () => {
   const contacts = [
     {
       label: "LinkedIn",
+      value: "linkedin.com/in/amine-el-hafsi",
       href: "https://linkedin.com/in/amine-el-hafsi",
     },
     {
       label: "TikTok",
+      value: "tiktok.com/@trendup_maroc",
       href: "https://tiktok.com/@trendup_maroc",
     },
     {
       label: "Instagram",
+      value: "instagram.com/hafssiamine",
       href: "https://instagram.com/hafssiamine",
     },
     {
       label: "Facebook",
+      value: "facebook.com/amine.hafssi",
       href: "https://facebook.com/amine.hafssi",
     },
     {
       label: "Email",
+      value: "amineelhafsi@email.com",
       href: "mailto:amineelhafsi@email.com",
     },
     {
       label: "Téléphone",
+      value: "+212 6 07 37 14 63",
       href: "tel:+212607371463",
     },
   ]
@@ -40,9 +46,10 @@ const ContactSection = () => {
             href={contact.href}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-4 p-4 bg-card rounded-lg border border-border hover:border-accent hover:bg-card/80 transition-all group cursor-pointer"
+            className="flex items-center justify-between p-4 bg-card rounded-lg border border-border hover:border-accent hover:bg-card/80 transition-all group cursor-pointer"
           >
-            {contact.label}
+            <span className="font-medium">{contact.label}</span>
+            <span className="text-muted-foreground text-sm">{contact.value}</span>
           </a>
         ))}
       </div>
