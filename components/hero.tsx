@@ -4,7 +4,7 @@ import Image from "next/image"
 
 export default function Hero() {
   return (
-    <section className="pt-20 lg:pt-32 pb-16 px-6 lg:pl-80 lg:pr-8">
+    <section className="pt-20 lg:pt-32 pb-16 px-6 lg:pl-32 lg:pr-32">
       <div className="flex flex-col lg:flex-row items-center gap-12 max-w-5xl">
         <div className="flex-1">
           <h2 className="text-4xl lg:text-5xl font-bold mb-6 text-pretty">Good afternoon</h2>
