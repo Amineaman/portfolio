@@ -33,7 +33,7 @@ const ContactSection = () => {
   ]
 
   return (
-    <section className="space-y-8">
+    <section id="contact" className="space-y-8 my-13">
       <div>
         <h2 className="text-3xl font-bold mb-2">Get in Touch</h2>
         <p className="text-muted-foreground">Let's connect and collaborate</p>

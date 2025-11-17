@@ -21,13 +21,19 @@ export default function Header({ activeSection, setActiveSection }: HeaderProps)
   const handleClick = (section: string) => {
     setActiveSection(section)
     setIsOpen(false)
+    
+    // Scroll to the section
+    const element = document.getElementById(section)
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth", block: "start" })
+    }
   }
 
   return (
     <>
       {/* Mobile Menu Button */}
       <button className="fixed top-6 left-6 z-50 lg:hidden cursor-pointer" onClick={() => setIsOpen(!isOpen)}>
-        {isOpen ? <X className="w-6 h-6 text-accent" /> : <Menu className="w-6 h-6 text-accent" />}
+        {isOpen ? <X className="w-6 h-6 text-accent bg-gray-500 opacity-50" /> : <Menu className="w-6 h-6 text-accent bg-gray-500" />}
       </button>
 
       {/* Mobile Menu Overlay */}

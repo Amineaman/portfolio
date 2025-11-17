@@ -45,7 +45,7 @@ export default function Experience() {
   ]
 
   return (
-    <section className="py-16 border-t border-border">
+    <section id="experience" className="py-16 border-t border-border">
       <h2 className="text-3xl font-bold mb-12 text-accent">Experience</h2>
       <div className="space-y-8">
         {experiences.map((exp, index) => (

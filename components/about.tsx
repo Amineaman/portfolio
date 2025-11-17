@@ -2,7 +2,7 @@
 
 export default function About() {
   return (
-    <section className="py-16 border-t border-border">
+    <section id="about" className="py-16 border-t border-border">
       <div className="space-y-8">
         <div>
           <h2 className="text-3xl font-bold mb-6 text-accent">About</h2>

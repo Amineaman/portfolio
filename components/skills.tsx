@@ -41,7 +41,7 @@ export default function Skills() {
   ]
 
   return (
-    <section className="py-16 border-t border-border">
+    <section id="skills" className="py-16 border-t border-border">
       <h2 className="text-3xl font-bold mb-12 text-accent">Skills & Expertise</h2>
       <div className="grid md:grid-cols-2 gap-8">
         {skillCategories.map((category, index) => (

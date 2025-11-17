@@ -19,7 +19,7 @@ export default function Hero() {
         </div>
 
         <div className="flex-shrink-0">
-          <div className="relative w-48 h-64 rounded-lg overflow-hidden border border-border shadow-lg">
+          <div className="relative w-58 h-94 rounded-lg overflow-hidden border border-border shadow-lg">
             <Image
               src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/profile-XL5cPQduHZ4x7kRQiPYAAsUg7spJeO.jpeg"
               alt="Amine El Hafsi"

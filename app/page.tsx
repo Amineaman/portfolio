@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useRef } from "react"
+import { useState, useRef, useEffect } from "react"
 import Header from "@/components/header"
 import Hero from "@/components/hero"
 import About from "@/components/about"
@@ -14,10 +14,30 @@ export default function Home() {
 
   const handleSectionChange = (section: string) => {
     setActiveSection(section)
-    if (mainRef.current) {
-      mainRef.current.scrollTo({ top: 0, behavior: "smooth" })
-    }
   }
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const sections = ["about", "experience", "skills", "contact"]
+      const scrollPosition = window.scrollY + 200 // offset for better detection
+
+      for (const section of sections) {
+        const element = document.getElementById(section)
+        if (element) {
+          const { offsetTop, offsetHeight } = element
+          if (scrollPosition >= offsetTop && scrollPosition < offsetTop + offsetHeight) {
+            setActiveSection(section)
+            break
+          }
+        }
+      }
+    }
+
+    window.addEventListener("scroll", handleScroll)
+    handleScroll() // Call once on mount
+
+    return () => window.removeEventListener("scroll", handleScroll)
+  }, [])
 
   return (
     <div className="flex min-h-screen bg-background text-foreground">
@@ -25,10 +45,10 @@ export default function Home() {
       <main ref={mainRef} className="flex-1 lg:ml-64 overflow-y-auto">
         <Hero />
         <div className="max-w-4xl mx-auto px-6 lg:px-8">
-          {activeSection === "about" && <About />}
-          {activeSection === "experience" && <Experience />}
-          {activeSection === "skills" && <Skills />}
-          {activeSection === "contact" && <Contact />}
+        <About />
+        <Experience />
+        <Skills />
+        <Contact />
         </div>
       </main>
     </div>
